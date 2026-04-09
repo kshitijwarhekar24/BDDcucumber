@@ -1,0 +1,20 @@
+src/test/java
+   ├── runner                → package
+   │     └── TestRunner.java → class
+   │
+   ├── stepDefinitions       → package
+   │     └── LoginSteps.java → class
+   │
+   ├── hooks                 → package
+   │     └── Hooks.java      → class
+   │
+   ├── pages                 → package
+   │     └── LoginPage.java  → class
+   │
+   └── utils                 → package
+         └── DriverFactory.java → class
+
+
+src/test/resources
+   └── features              → folder
+         └── login.feature   → feature file
